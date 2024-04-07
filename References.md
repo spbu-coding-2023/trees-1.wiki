@@ -47,7 +47,7 @@ Same across all trees.
 |  fun <T> postOrder(extractionFunction: (R) -> T): List<T>                                                            | Performs a postorder traversal of the tree                                             |
 |  fun <T> levelOrder(extractionFunction: (R) -> T): List<T>                                                           | Performs a levl order traversal of the tree                                            |
 
-Where `R` is a type of the tree node, see [Nodes](nodes) for more details.
+Where `R` is a type of the tree node, see [Nodes](#nodes) for more details.
 
 # Nodes
 
